@@ -1,0 +1,1 @@
+If you have tips for getting Contextify installed on Windows, add them here.
