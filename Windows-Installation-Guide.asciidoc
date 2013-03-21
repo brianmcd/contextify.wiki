@@ -1,1 +1,3 @@
 For Windows XP/Vista/7, check the https://github.com/TooTallNate/node-gyp/wiki/Visual-Studio-2010-Setup[Visual Studio 2010 setup recommendations in node-gyp]
+
+Also, see here: https://github.com/tmpvar/jsdom#contextify
