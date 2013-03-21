@@ -1,1 +1,1 @@
-Welcome to the contextify wiki!
+[Windows Install Guide](https://github.com/brianmcd/contextify/wiki/Windows-Installation-Guide)
