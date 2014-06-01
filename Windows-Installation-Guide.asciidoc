@@ -9,5 +9,7 @@ Because it wasn't obvious to me what to do once things actually worked, take the
 http://stackoverflow.com/questions/10226301/building-contextify-under-windows-7-x64-for-nodejs-jquery
 
 Potentially helpful issues:
+
 * https://github.com/brianmcd/contextify/issues/96
 * https://github.com/brianmcd/contextify/issues/110
+* https://github.com/brianmcd/contextify/issues/83
