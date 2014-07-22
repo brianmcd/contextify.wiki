@@ -8,6 +8,10 @@ Because it wasn't obvious to me what to do once things actually worked, take the
 
 http://stackoverflow.com/questions/10226301/building-contextify-under-windows-7-x64-for-nodejs-jquery
 
+07/22/2014: *MSB8008*: Specified platform toolset is not installed or invalid. This link could be helpful:
+
+http://zxtech.wordpress.com/2013/02/20/contextify-specified-platform-toolset-v110-is-not-installed-or-invalid/ 
+
 Potentially helpful issues:
 
 * https://github.com/brianmcd/contextify/issues/96
