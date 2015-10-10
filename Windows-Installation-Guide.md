@@ -29,6 +29,6 @@ Potentially helpful issues:
 full procedure:
 - download and install python https://www.python.org/downloads/
 - download and install build tool http://www.visualstudio.com/downloads/download-visual-studio-vs#d-build-tools
-- setup search path, so that node-gyp can find python (basic skill, right?)
+- setup search path, so that node-gyp can find python (basic skill,¿ right?)
 
 ***
