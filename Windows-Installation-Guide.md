@@ -1,6 +1,6 @@
 For Windows XP/Vista/7, check the [Visual Studio 2010 setup recommendations in node-gyp](https://github.com/TooTallNate/node-gyp/wiki/Visual-Studio-2010-Setup)
 
-Also, see here: https://github.com/tmpvar/jsdom#contextify
+Also, see here: https://github.com/tmpvar/jsdom/blob/149e52d2a82a677686c99579ebe88bf0ddd1454f/README.md#contextify
 
 Because it wasn't obvious to me what to do once things actually worked, take the contextify.node file from build/Release/ (or /build/Debug/) and put it in a folder named "contextify" under the node_modules folder for your copy of node or the package you are using.
 
